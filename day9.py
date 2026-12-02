@@ -29,10 +29,10 @@
 # print(min_value)
 
 
-text="rama is going"
-word=text.split()
-for x in word:
-    print(x,len(x))
+# text="rama is going"
+# word=text.split()
+# for x in word:
+#     print(x,len(x))
 
 
 
